@@ -56,6 +56,9 @@ docker compose up --build
 
 La documentación estará disponible en `http://localhost:8080/swagger`.
 
+El frontend puede ejecutarse desde `http://localhost:5173` o `http://localhost:3000`.
+Esos orígenes están autorizados en la configuración CORS de desarrollo.
+
 ## Inicio de sesión de desarrollo
 
 Usa los valores `ADMIN_EMAIL` y `ADMIN_PASSWORD` definidos en `.env`:
@@ -110,7 +113,7 @@ dotnet run --project src/NucleoInventario.Api
 - Incorporar paginación e historial consultable de movimientos.
 - Usar migraciones de Entity Framework en despliegues.
 - Agregar pruebas de integración con PostgreSQL mediante Testcontainers.
-- Conectar el frontend Núcleo Inventario.
+- Desplegar la API y el frontend juntos en un entorno público.
 
 ## Autor
 
