@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/NucleoInventario.Api/NucleoInventario.Api.csproj" />
+  <Project Path="tests/NucleoInventario.Api.Tests/NucleoInventario.Api.Tests.csproj" />
+</Solution>
